@@ -146,6 +146,7 @@ The live site includes several interactive features to make browsing easy and en
 
 This repository serves as a personal collection of open-source tools that I find genuinely useful. It's designed to:
 
+| **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | Local production-hygiene gate for AI coding agents: secret scanning, command firewall, mutation gate and flaky-test detection. | ISC |
 - Help others discover high-quality open-source alternatives to popular commercial software
 - Provide a quick reference for tools across different categories (AI, automation, design, productivity, security, etc.)
 - Serve as a starting point for anyone looking to self-host or adopt open-source solutions
